@@ -1,0 +1,1 @@
+![Rplot_topic2.png](C:\Users\kento\Desktop\トピックモデル)
